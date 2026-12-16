@@ -1,0 +1,30 @@
+name: fluxor_plus
+description: Universal AI-powered learning platform.
+publish_to: 'none'
+version: 0.2.2+4
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  http: ^1.2.2
+  supabase_flutter: ^2.18.5
+  shared_preferences: ^2.3.2
+  speech_to_text: ^7.0.0
+  flutter_tts: ^4.2.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.4
+flutter:
+  uses-material-design: true
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/fluxor_app_icon.png"
+  adaptive_icon_background: "#080D25"
+  adaptive_icon_foreground: "assets/fluxor_app_icon.png"
+  min_sdk_android: 23
