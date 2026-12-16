@@ -1,7 +1,7 @@
 name: fluxor_plus
 description: Universal AI-powered learning platform.
 publish_to: 'none'
-version: 0.2.3+5
+version: 0.3.0+7
 environment:
   sdk: '>=3.4.0 <4.0.0'
 dependencies:
@@ -11,7 +11,8 @@ dependencies:
   http: ^1.2.2
   supabase_flutter: ^2.18.5
   shared_preferences: ^2.3.2
-  speech_to_text: ^7.0.0
+  speech_to_text: ^7.3.0
+  image_picker: ^1.1.2
   flutter_tts: ^4.2.0
 dev_dependencies:
   flutter_test:
