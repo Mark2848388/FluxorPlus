@@ -1,4 +1,4 @@
-# Fluxor Plus — 0.2.2
+# Fluxor Plus — 0.2.3
 
 Универсальная образовательная платформа на Flutter: AI-наставник, голосовой ввод и озвучивание ответов, направления обучения и основа для персональных учебных траекторий.
 
@@ -62,3 +62,9 @@ flutter build apk --release \
 ## App icon
 
 The Android launcher icon is `assets/fluxor_app_icon.png` and is generated during CI using `flutter_launcher_icons`.
+
+
+## Исправление 0.2.3
+- Переписан метод приветственного экрана AI Tutor: устранена синтаксическая ошибка Dart в `ai_tutor_page.dart`.
+- Добавлен корректный `test/widget_test.dart`, который проверяет `FluxorApp` вместо отсутствующего `MyApp`.
+- Обновлена версия приложения до 0.2.3+5.

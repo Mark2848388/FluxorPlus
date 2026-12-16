@@ -76,5 +76,58 @@ class _AiTutorPageState extends State<AiTutorPage> {
       ])))
     ]));
 
-  Widget _welcome() => Center(child: SingleChildScrollView(child: Padding(padding: const EdgeInsets.all(28), child: Column(mainAxisSize: MainAxisSize.min, children: [const Icon(Icons.auto_awesome_rounded, size: 46, color: Color(0xFF9DB8FF)), const SizedBox(height: 18), const Text('С чего начнём?', style: TextStyle(fontSize: 24, fontWeight: FontWeight.w700)), const SizedBox(height: 8), const Text('Задай вопрос текстом или нажми на микрофон. Fluxor объяснит тему, поможет разобраться с задачей и озвучит ответ.', textAlign: TextAlign.center, style: TextStyle(color: Colors.white60, height: 1.5)), const SizedBox(height: 22), Wrap(spacing: 8, runSpacing: 8, alignment: WrapAlignment.center, children: ['Объясни дроби', 'Подготовь к ОГЭ', 'Научи Python', 'Проверь мой английский'].map((s) => ActionChip(label: Text(s), onPressed: () { input.text = s; send(); })).toList())])));
+  Widget _welcome() {
+    final suggestions = <String>[
+      'Объясни дроби',
+      'Подготовь к ОГЭ',
+      'Научи Python',
+      'Проверь мой английский',
+    ];
+
+    return Center(
+      child: SingleChildScrollView(
+        child: Padding(
+          padding: const EdgeInsets.all(28),
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              const Icon(
+                Icons.auto_awesome_rounded,
+                size: 46,
+                color: Color(0xFF9DB8FF),
+              ),
+              const SizedBox(height: 18),
+              const Text(
+                'С чего начнём?',
+                style: TextStyle(fontSize: 24, fontWeight: FontWeight.w700),
+              ),
+              const SizedBox(height: 8),
+              const Text(
+                'Задай вопрос текстом или нажми на микрофон. '
+                'Fluxor объяснит тему, поможет разобраться с задачей '
+                'и озвучит ответ.',
+                textAlign: TextAlign.center,
+                style: TextStyle(color: Colors.white60, height: 1.5),
+              ),
+              const SizedBox(height: 22),
+              Wrap(
+                spacing: 8,
+                runSpacing: 8,
+                alignment: WrapAlignment.center,
+                children: suggestions.map((suggestion) {
+                  return ActionChip(
+                    label: Text(suggestion),
+                    onPressed: () {
+                      input.text = suggestion;
+                      send();
+                    },
+                  );
+                }).toList(),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
 }
